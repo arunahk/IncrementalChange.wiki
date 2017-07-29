@@ -1,5 +1,7 @@
 # Mobile App Information
 
+[Mobile App Prototype](https://share.proto.io/R8FPU2/)
+
 Our problem focused on customer interaction with charities.
 
 > Traditionally, charities have relied on running annual appeals in order to increase donations and publicise their causes. However, the medium of spending money is changing. Cash usage in New Zealand is declining year on year, and it is not so common to have change rattling round in your pocket waiting to be spent. 
